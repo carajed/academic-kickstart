@@ -66,6 +66,7 @@ subtitle = ""
  # CSS class.
  css_class = ""
 +++
+Jackson, C. & Shakeel, A. (2025). [Creating Coherence: Does Instructional Alignment Affect the Impact of Tutoring?](https://edworkingpapers.com/ai25-1332) Annenberg EdExchange EdWorkingPapers.
 
 Jackson, C. (2022). [Democratizing the Development of Evidence.](https://journals.sagepub.com/doi/full/10.3102/0013189X211060357) Educational Researcher. Online first on November 19, 2021.
 
