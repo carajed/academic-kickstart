@@ -19,6 +19,46 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[item]]
+  organization = "Education Finance and Policy"
+  organization_url = "https://direct.mit.edu/edfp"
+  title = "Associate Editor"
+  url = ""
+  certificate_url = ""
+  date_start = "2025-06-01"
+  date_end = ""
+  description = """Education Finance and Policy (EFP) publishes policy-relevant research papers concerning education finance, policy, and practice. The journal draws from a range of fields—including economics, political science, public administration and policy, law, and education—covering topics that span from early childhood to graduate education in the United States and around the world."""
+
+  [[item]]
+  organization = "Future of Evidence in Education in Education Network"
+  organization_url = "https://www.edevidencenetwork.org"
+  title = ""
+  url = ""
+  certificate_url = ""
+  date_start = "2025-12-15"
+  date_end = ""
+  description = """A cross-sector group of researchers, evaluators, and evidence leaders working to make education evidence  more credible, interpretable, and useful."""
+
+  [[item]]
+  organization = "EdFund"
+  organization_url = "https://ed-fund.org/"
+  title = "Advisory Board Member"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-04-05"
+  date_end = ""
+  description = """EdFund bridges research + policy to improve how we fund public schools."""
+
+  [[item]]
+  organization = "The Special Educator Workforce: A Research COllaborative (SPARC)"
+  organization_url = "https://sparccenter.org/"
+  title = "Policy Advisory Board Member"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-04-05"
+  date_end = ""
+  description = """SPARC conducts research and leads systemic change to strengthen the special educator workforce."""
+  
+[[item]]
   organization = "Strategic Data Project"
   organization_url = "https://sdp.cepr.harvard.edu/home"
   title = "Data Fellow"
