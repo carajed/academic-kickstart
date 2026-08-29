@@ -31,7 +31,7 @@ date_format = "Jan 2006"
   [[item]]
   organization = "Future of Evidence in Education in Education Network"
   organization_url = "https://www.edevidencenetwork.org"
-  title = ""
+  title = "Founding Member"
   url = ""
   certificate_url = ""
   date_start = "2025-12-15"
