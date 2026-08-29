@@ -66,7 +66,12 @@ subtitle = ""
  # CSS class.
  css_class = ""
 +++
+
+Bassok, D., Jackson, C., & Kurlaender, M. (2026). [Rebuilding IES to amplify the impact of education research on student outcomes.](https://www.brookings.edu/articles/rebuilding-ies-to-amplify-the-impact-of-education-research-on-student-outcomes/) Brookings Institute. 
+
 Jackson, C. & Shakeel, A. (2025). [Creating Coherence: Does Instructional Alignment Affect the Impact of Tutoring?](https://edworkingpapers.com/ai25-1332) Annenberg EdExchange EdWorkingPapers.
+
+Jackson, C., Bassok, D., Boulay, B., Kurlaender, M., Page, L., & Tipton, E. (2025). [Cutting research funding would make education less effective and efficient.](https://www.brookings.edu/articles/cutting-research-funding-would-make-education-less-effective-and-efficient/) Brookings Institute. 
 
 Jackson, C. (2022). [Democratizing the Development of Evidence.](https://journals.sagepub.com/doi/full/10.3102/0013189X211060357) Educational Researcher. Online first on November 19, 2021.
 
