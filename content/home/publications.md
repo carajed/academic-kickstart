@@ -70,9 +70,11 @@ Jackson, C. & Wolf, B. (2026). [A Policy Framework for Building Relevant and Rig
 
 Institute of Education Sciences. (2026). [Evaluation of the 2019–24 Comprehensive Centers Program: Early Implementation and Interim Outcomes.](https://ies.ed.gov/use-work/resource-library/report/evaluation-report/evaluation-2019-24-comprehensive-centers-program-early-implementation-and-interim-outcomes). 
 
+Jackson, C. (2026). [Presidential Essay: AEFP’s Role in an Evidence-Informed Education Ecosystem.](https://direct.mit.edu/edfp/article/21/2/193/136229/Presidential-Essay-AEFP-s-Role-in-an-Evidence). Education Finance and Policy, 21(2), 193–203.
+
 Jackson, C. & Shakeel, A. (2025). [Creating Coherence: Does Instructional Alignment Affect the Impact of Tutoring?](https://edworkingpapers.com/ai25-1332) Annenberg EdExchange EdWorkingPapers.
 
-Jackson, C. (2022). [Democratizing the Development of Evidence.](https://journals.sagepub.com/doi/full/10.3102/0013189X211060357) Educational Researcher. Online first on November 19, 2021.
+Jackson, C. (2022). [Democratizing the Development of Evidence.](https://journals.sagepub.com/doi/full/10.3102/0013189X211060357) Educational Researcher, 51(3), 209-215.
 
 Tarasawa, B., Gotwals, A.W., & Jackson, C., eds. (2020) [Assessment Education: Bridging Research, Theory, and Practice to Promote Equity and Student Learning.](https://rowman.com/ISBN/9781475851069/Assessment-Education-Bridging-Research-Theory-and-Practice-to-Promote-Equity-and-Student-Learning) Rowman & Littlefield.
 
