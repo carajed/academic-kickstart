@@ -12,7 +12,7 @@ subtitle = ""
 
 [content]
   # Page type to display. E.g. post, talk, or publication.
-  page_type = "publication"
+  page_type = "papers"
   
   # Choose how much pages you would like to display (0 = all pages)
   count = 5
@@ -66,6 +66,9 @@ subtitle = ""
  # CSS class.
  css_class = ""
 +++
+Jackson, C. & Wolf, B. (2026). [A Policy Framework for Building Relevant and Rigorous Evidence in Education.](https://edworkingpapers.com/ai26-1668). Annenberg EdExchange EdWorkingPapers.
+
+Institute of Education Sciences. (2026). [Evaluation of the 2019–24 Comprehensive Centers Program: Early Implementation and Interim Outcomes.](https://ies.ed.gov/use-work/resource-library/report/evaluation-report/evaluation-2019-24-comprehensive-centers-program-early-implementation-and-interim-outcomes). 
 
 Bassok, D., Jackson, C., & Kurlaender, M. (2026). [Rebuilding IES to amplify the impact of education research on student outcomes.](https://www.brookings.edu/articles/rebuilding-ies-to-amplify-the-impact-of-education-research-on-student-outcomes/) Brookings Institute. 
 
