@@ -7,7 +7,7 @@ headless = false  # This file represents a page section.
 active = false  # Activate this widget? true/false
 weight = 70  # Order that this section will appear.
 
-title = ""
+title = "Webinars"
 subtitle = ""
 
 [content]
@@ -69,3 +69,8 @@ subtitle = ""
  # CSS class.
  css_class = ""
 +++
+Association for Education Finance and Policy (2026, December). [From Research to Policy: Writing Successful Education Finance & Policy Briefs Webinar](https://www.youtube.com/watch?v=q1r1vmukJq0)
+
+Agora Education Research (2026, July). [Lost in Transit: When Data Doesn't Travel](https://www.youtube.com/watch?v=hp_9UnPzhGo)
+
+Association for Education Finance and Policy (2026, June). [Scarce Resources, Smarter Investments: How Outcomes Based Contracting Can Help States and Districts](https://www.youtube.com/watch?v=ZuFdEUJoBrE)
