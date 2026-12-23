@@ -67,6 +67,8 @@ subtitle = ""
  css_class = ""
 +++
 
+Bassok, D., Jackson, C., & Kurlaender, M. (2026). [Rebuilding IES to amplify the impact of education research on student outcomes.](https://www.brookings.edu/articles/rebuilding-ies-to-amplify-the-impact-of-education-research-on-student-outcomes/) Brookings Institute. 
+
 Jackson, C., Bassok, D., Boulay, B., Kurlaender, M., Page, L. & Tipton, E. (2025). [Cutting research funding would make education less effective and efficient](https://www.brookings.edu/articles/cutting-research-funding-would-make-education-less-effective-and-efficient/) Brookings Institute.
 
 Jackson, C. (2025). [How Teachers Can Judge the Credibility of Research](https://www.edweek.org/teaching-learning/opinion-how-teachers-can-judge-the-credibility-of-research/2025/03) Education Week: Classroom Q & A with Larry Ferlazzo.    
