@@ -68,6 +68,8 @@ subtitle = ""
 +++
 Jackson, C. & Wolf, B. (2026). [A Policy Framework for Building Relevant and Rigorous Evidence in Education.](https://edworkingpapers.com/ai26-1668). Annenberg EdExchange EdWorkingPapers.
 
+Future of Evidence in Education Network. (2026). [Evaluating Causal Evidence in Education: A Practical Guide.](https://www.edevidencenetwork.org/evaluating-causal-evidence-in-education-a-practical-guide). Jackson, C. & Miratrix, L., eds. 
+
 Institute of Education Sciences. (2026). [Evaluation of the 2019–24 Comprehensive Centers Program: Early Implementation and Interim Outcomes.](https://ies.ed.gov/use-work/resource-library/report/evaluation-report/evaluation-2019-24-comprehensive-centers-program-early-implementation-and-interim-outcomes). 
 
 Jackson, C. (2026). [Presidential Essay: AEFP’s Role in an Evidence-Informed Education Ecosystem.](https://direct.mit.edu/edfp/article/21/2/193/136229/Presidential-Essay-AEFP-s-Role-in-an-Evidence). Education Finance and Policy, 21(2), 193–203.
