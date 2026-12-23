@@ -67,6 +67,8 @@ subtitle = ""
  css_class = ""
 +++
 
+The School Perceptions Podcast (2026, May 25). [Episode 36. Why Integrity > Fidelity in Research Implementation](https://podcasts.apple.com/us/podcast/36-why-integrity-fidelity-in-research-implementation/id1798680246?i=1000766206773)
+
 About Practice (August 2022). [Democratizing the Development of Evidence](https://podcasts.apple.com/us/podcast/about-practice/id1551513754?i=1000576155382) 
 
 Donuts in the Lounge: A Podcast for Educators (March 2022). [The Rules Come From Somewhere](https://podcasts.apple.com/us/podcast/the-rules-come-from-somewhere-with-dr-cara-jackson/id1610942852?i=1000554854264) 
