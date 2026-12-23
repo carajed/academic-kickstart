@@ -9,10 +9,12 @@ authors: admin
 superuser: true
 
 # Role/position
-role: Research & Evaluation
+role: Research, Evaluation, & Evidence Use
 
 # Organizations/Affiliations
 organizations:
+  - name: Future of Evidence in Education Network
+    url: https://www.edevidencenetwork.org/
   - name: Evidence Use in Education LLC
     url: https://www.linkedin.com/company/evidence-use-in-education-llc/
 
@@ -61,4 +63,4 @@ email: "carajed@gmail.com"
 # - Visitors
 ---
 
-My focus is on helping schools, districts, and state education agencies improve the quality of educational opportunities. I've conducted education research and evidence reviews on a variety of topics, including interventions intended to improve student outcomes, policies related to school and teacher quality, and teacher preparation. I am the Senior Fellow, Research & Evidence Use, at the [Center for Outcomes Based Contracting at the Southern Education Foundation](https://obc.southerneducation.org/) and past president of the [Association for Education Finance & Policy](https://aefpweb.org/). I have also taught Economic Inquiry in Education at [American University](https://www.american.edu/soe/policy/faculty.cfm) and talk about education research, policy, and practice on [Bluesky](https://bsky.app/profile/carajackson.bsky.social)‬. Earlier in my career, I taught preschool and kindergarten in New York City.
+My focus is on helping schools, districts, and state education agencies improve the quality of educational opportunities. I've conducted education research and evidence reviews on a variety of topics, including interventions intended to improve student outcomes, policies related to school and teacher quality, and teacher preparation. I am the Senior Fellow, Research & Evidence Use, at the [Center for Outcomes Based Contracting](https://centerforobc.org/) and past president of the [Association for Education Finance & Policy](https://aefpweb.org/). I have also taught Economic Inquiry in Education at [American University](https://www.american.edu/soe/policy/faculty.cfm) and talk about education research, policy, and practice on [Bluesky](https://bsky.app/profile/carajackson.bsky.social)‬. Earlier in my career, I taught preschool and kindergarten in New York City.
