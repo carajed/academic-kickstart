@@ -70,8 +70,6 @@ Jackson, C. & Wolf, B. (2026). [A Policy Framework for Building Relevant and Rig
 
 Institute of Education Sciences. (2026). [Evaluation of the 2019–24 Comprehensive Centers Program: Early Implementation and Interim Outcomes.](https://ies.ed.gov/use-work/resource-library/report/evaluation-report/evaluation-2019-24-comprehensive-centers-program-early-implementation-and-interim-outcomes). 
 
-Bassok, D., Jackson, C., & Kurlaender, M. (2026). [Rebuilding IES to amplify the impact of education research on student outcomes.](https://www.brookings.edu/articles/rebuilding-ies-to-amplify-the-impact-of-education-research-on-student-outcomes/) Brookings Institute. 
-
 Jackson, C. & Shakeel, A. (2025). [Creating Coherence: Does Instructional Alignment Affect the Impact of Tutoring?](https://edworkingpapers.com/ai25-1332) Annenberg EdExchange EdWorkingPapers.
 
 Jackson, C., Bassok, D., Boulay, B., Kurlaender, M., Page, L., & Tipton, E. (2025). [Cutting research funding would make education less effective and efficient.](https://www.brookings.edu/articles/cutting-research-funding-would-make-education-less-effective-and-efficient/) Brookings Institute. 
