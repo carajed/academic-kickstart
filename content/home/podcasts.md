@@ -1,5 +1,5 @@
 +++
-# A Recent Blog Posts section created with the Pages widget.
+# A Recent Podcasts section created with the Pages widget.
 # This section displays podcasts from `content/podcasts/`.
 
 widget = "pages"  # See https://sourcethemes.com/academic/docs/page-builder/
